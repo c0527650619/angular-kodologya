@@ -1,0 +1,13 @@
+<h2>Contacts</h2>
+
+@for (contact of contacts(); track contact.id) {
+  <div>
+    <p>Id: {{ contact.id }}</p>
+    <p>Lastname: {{ contact.lastname }}</p>
+    <p>Firstname: {{ contact.firstname }}</p>
+    <p>Email: {{ contact.email }}</p>
+    <p>Phone: {{ contact.phone }}</p>
+    <p>Status: {{ contact.status }}</p>
+    <hr/>
+  </div>
+}
